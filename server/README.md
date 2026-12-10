@@ -29,14 +29,14 @@ TaskFlow is a simple task management application developed using the MERN stack.
 ## 4. Project Architecture
 
 TaskFlow/
-  client/       - React frontend
-  server/
-    config/     - Database connection
-    models/     - MongoDB models
-    routes/     - REST API routes
-    server.js   - Backend entry point
-  README.md
-  .gitignore
+client/ - React frontend
+server/
+config/ - Database connection
+models/ - MongoDB models
+routes/ - REST API routes
+server.js - Backend entry point
+README.md
+.gitignore
 
 ## 5. Installation and Setup
 
@@ -47,7 +47,7 @@ TaskFlow/
 
 ### Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+(https://github.com/HemanthKumarPirla-30539/Todo-App_MernStack.git)
 
 cd TaskFlow
 
@@ -68,8 +68,6 @@ npm run dev
 
 ### Frontend setup
 
-Open another terminal:
-
 cd client
 
 npm install
@@ -80,24 +78,21 @@ Open http://localhost:5173/
 
 ## 6. API Endpoints
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | /api/tasks | Get all tasks |
-| POST | /api/tasks | Create a task |
-| PUT | /api/tasks/:id | Update a task |
+| Method | Endpoint       | Description   |
+| ------ | -------------- | ------------- |
+| GET    | /api/tasks     | Get all tasks |
+| POST   | /api/tasks     | Create a task |
+| PUT    | /api/tasks/:id | Update a task |
 | DELETE | /api/tasks/:id | Delete a task |
 
 ## 7. Screenshots
 
-Add screenshots of:
-- TaskFlow dashboard
-- Adding a task
-- Task status update
-- Completed task list
+in Screenshots folder All application related outputs are inserted
 
 ## 8. Testing
 
 The application was tested for:
+
 - Creating tasks
 - Retrieving tasks
 - Updating tasks
@@ -108,24 +103,11 @@ The application was tested for:
 
 ## 9. AI Development Experience – Code0
 
-Code0 was used during selected development activities.
+1.React Dashboard:Used Code0 to assist with the dashboard UI and verified it by running the React application.
 
-Document 3–5 actual activities below:
+2. Backend APIs:Used Code0 to assist with Express CRUD APIs and verified them using Talend API Tester.
 
-1. [Actual Code0 activity]
-   - How Code0 helped:
-   - Independent verification:
-   - Final outcome:
-
-2. [Actual Code0 activity]
-   - How Code0 helped:
-   - Independent verification:
-   - Final outcome:
-
-3. [Actual Code0 activity]
-   - How Code0 helped:
-   - Independent verification:
-   - Final outcome:
+3. MongoDB Integration: Used Code0 for Mongoose integration guidance and verified that tasks were saved and retrieved successfully.
 
 ## 10. Known Limitations
 
